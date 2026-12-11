@@ -1,7 +1,7 @@
 baseURL = "http://xamado.github.io"
 title = "Xavier Amado"
 theme = "hugo-coder"
-languageCode = "en"
+locale = "en"
 defaultContentLanguage = "en"
 pygmentsStyle = "bw"
 pygmentsCodeFences = true
@@ -110,7 +110,7 @@ rel = "alternate"
 type = "application/rss+xml"
 
 [languages.en]
-languageName = ":uk:"
+label = ":uk:"
 
 [[languages.en.menu.main]]
 name = "About"
